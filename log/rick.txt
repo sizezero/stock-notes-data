@@ -117,7 +117,7 @@ Dec 27, 2010
 
 TRADE buy 1212@8.25 balance 3672 commission 7
 
-Feb 6, 20100
+Feb 6, 2011
 
 BUY $11.00
 SELL $19.00
@@ -437,4 +437,47 @@ Jul 31, 2025
 
 TRADE buy 1390@35.8367 balance 18755 commission 0
 
+Dec 16, 2026
+
+The 10K came out and the stock plumetted below my buy price. I picked some up but only half of what I expected to buy ($50K instead of $100K). I didn't want to miss the plunge but I really needed to review the results before going in more.
+
+TRADE buy 2380@20.9533 balance 21135 commission 0
+
+---transcript notes ---
+
+Travis Reese is the relatively new interim CEO replacing Eric Langan. Albert Molina is the interim CFO.
+
+Bombshells had improved revenue while clubs slightly declined. "Lower legal accrualls" helped. They call this a "challanging environments". Cash was used to reduce debt to $233M. The claim "reduced debt to lowest levels since 2Q24" seems like a lame boast.
+
+Cash flow reduction looks bad:
+"Net cash provided by operating activities and free cash flows declined $5.6 million and $6.3 million, respectively. This primarily reflects a $12.9 million reduction in accounts payable. This was largely due to the amount of cash operating expenses paid in the fourth quarter of '26 compared to the fourth quarter of '25. All other sources of net cash provided by operating activities increased $7.3 million. Adjusted EBITDA was $13.7 million compared to $7.4 million, an increase of $6.3 million year-over-year."
+
+They have a back to basics five year plan which is FY25-29. Generate $250M of FCF. 40% club acquisitions, 60% buybacks, debt reduction, and dividends. FY29 goals: $400M revenue, $75M FCF, 7.5M shares outstanding. Current state is way ahead: debt down 9%, FCF is 31% of 250M goal, rev $115M to reach $400M goal, share buybacks are at 90% to reach 7.5M outstanding.
+
+Eric talking about using cash to buy back stock:
+"But on the other properties, we would end up with a considerable amount of cash back to us. And that would go straight into a stock buyback basically at this point. Once we have ADW paid down, we'll have the $1 million a month, we're paying on that debt as well as any extra cash from the sales to buy back stock, especially at these prices under $30 is crazy to us, under $40. We're going to be pretty aggressive buying back stock once we get back to that level again."
+
+The big note is "under $30 is crazy to us"
+
+Discussion about debt payment schedules. It looks like share buyback was paused due to these debt deadlines.
+
+Bombshells recovery was somewhat due to improving the food and making it less liquor centric.
+
+Club strategy when there is a market downturn is to change from quality of customer to quantity of customer. Do anything to get butts in seats.
+
+They can't discuss the court case.
+
+Only one caller: Jason Scheurer from Orchard Wealth Management. Tiny firm with $2.6M undermanagement and registered in Puerto Rico.
+
+There is that glaring privately negotiated stock repurchase of 3.8M shares at $36.54 in 2026. I wonder what this was and who it was with? Why buy it back at such an inflated price?
+
+------
+
+The industry looks to be in bad shape right now but Rick seems to navigating it fairly well.
+Positives: great progress on back to basics plan, stock seems way undervalued
+Negatives: debt overhand could get problematic, court case is a risky overhang, interim CEO and CFO is not a good sign, so few callers shows lack of interest in the company.
+
+The stock has popped a bit since my purchase but I don't know if I want to load up more now. I think I should keep the next $50K handy in case of a further pullback.
+
+BUY $18
 
