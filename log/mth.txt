@@ -18,3 +18,11 @@ The stock has run up since my purchase. Sticking a buy price at 5% below my firs
 
 BUY $56.22
 
+Dec 21, 2026
+
+TRADE buy 1800@55.43 balance 3400 commission 0
+
+I've got my initial position. I don't know if I want to buy more at this point since the housing industry is not doing that well. Maybe watch if it drops 10% from the current price.
+
+BUY $49.90
+
